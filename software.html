@@ -124,6 +124,8 @@
   
 
   
+
+  
     
       <li><a href="/cf-convention.github.io/conventions.html">Conventions</a></li>
     
@@ -146,19 +148,19 @@
   
 
   
-
-  
     
       <li><a href="/cf-convention.github.io/Training/">Training</a></li>
     
   
 
   
-
-  
     
       <li><a href="/cf-convention.github.io/Meetings/">Meetings</a></li>
     
+  
+
+  
+
   
 
   
@@ -313,7 +315,7 @@ The resulting object is logically equivalent to the original, and can be process
 
 <h3 id="netcdf-java-library">netCDF-Java Library</h3>
 
-<p>The <a href="https://archive.unidata.ucar.edu/software/netcdf-java/">netCDF Java library</a> provides an interface for scientific data access.
+<p>The <a href="https://docs.unidata.ucar.edu/netcdf-java/current/userguide/index.html">netCDF Java library</a> provides an interface for scientific data access.
 It can be used to read scientific data from a variety of file formats including netCDF, HDF, GRIB, BUFR, and many others, as well as a variety of remote data access protocols.
 It implements the <a href="https://docs.unidata.ucar.edu/netcdf-java/current/userguide/common_data_model_overview.html">Unidata Common Data Model</a> which uses CF and other metadata conventions in its Coordinate System and Scientific Feature Type layers.
 NetCDF-Java can write netCDF-3/4 files that conform to the CF Metadata Conventions.</p>
@@ -354,6 +356,11 @@ Currently supported are:</p>
 
 <p><a href="https://cf-xarray.readthedocs.io/en/latest/index.html">cf_xarray</a> mainly provides an accessor (<code class="language-plaintext highlighter-rouge">DataArray.cf</code> or <code class="language-plaintext highlighter-rouge">Dataset.cf</code>) that allows you to interpret <a href="http://cfconventions.org/">Climate and Forecast metadata convention attributes</a> present on <a href="https://github.com/pydata/xarray">xarray</a> objects.</p>
 
+<h3 id="ncdfcf---r-package-for-reading-and-writing-cf-encoded-netcdf-files"><code class="language-plaintext highlighter-rouge">ncdfCF</code> - R package for reading and writing CF-encoded netCDF files</h3>
+
+<p>R package <a href="https://cran.r-project.org/package=ncdfCF"><code class="language-plaintext highlighter-rouge">ncdfCF</code></a> reads and writes a wide variety of CF-encoded netCDF files, providing users with a high-level view of the dataset: all data variables are identified and associated with related data such as coordinate variables, boundary variables, auxiliary latitude-longitude grids, ancillary and external variables, formula terms, etc.
+The package contains a full set of functions to subset and select data, summarising over time, profiles by location or transect, as well as basic processing functions such as arithmetic and plotting.</p>
+
 <h2 id="commercial-software-packages">Commercial Software Packages</h2>
 
 <h3 id="arcgis-pro">ArcGIS Pro</h3>
@@ -376,7 +383,10 @@ Analysis results based on netCDF data can be shared and viewed across the web as
       <a href="/cf-convention.github.io/discussion">Contact the CF community</a> with questions, comments and suggestions about CF metadata or this website
       </p>
       <p>This site is open source in line with the <a href="https://creativecommons.org/publicdomain/zero/1.0/">Creative Commons Zero CC0 Deed</a>.&emsp;&emsp;&emsp;&emsp;&emsp;
-        <a href="https://github.com/cofinoa/cf-convention.github.io/edit/main/software.md">Improve this page!</a></p>
+        
+          <a href="https://github.com/cofinoa/cf-convention.github.io/edit/main/software.md">Improve this page!</a>
+        
+      </p>
       </footer>
     </div> <!-- /container -->
 
